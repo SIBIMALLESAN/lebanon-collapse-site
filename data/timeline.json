@@ -1,0 +1,121 @@
+{
+  "title": "Timeline",
+  "intro": "[One or two sentences introducing the timeline. Click any event to read more.]",
+  "categories": [
+    "Politics",
+    "Banking & Currency",
+    "Health",
+    "Education",
+    "Society"
+  ],
+  "events": [
+    {
+      "date": "[Month Year]",
+      "title": "[Event 1 title]",
+      "category": "Politics",
+      "text": "[About 30 words. What happened and why it matters.]",
+      "image": "images/timeline/event-1.jpg",
+      "imageCaption": "Caption: describe the photo and credit the photographer",
+      "source": "[Source name, linked like [1](#sources)]"
+    },
+    {
+      "date": "[Month Year]",
+      "title": "[Event 2 title]",
+      "category": "Banking & Currency",
+      "text": "[About 30 words. What happened and why it matters.]",
+      "image": "",
+      "imageCaption": "",
+      "source": "[Source name, linked like [1](#sources)]"
+    },
+    {
+      "date": "[Month Year]",
+      "title": "[Event 3 title]",
+      "category": "Health",
+      "text": "[About 30 words. What happened and why it matters.]",
+      "image": "",
+      "imageCaption": "",
+      "source": "[Source name, linked like [1](#sources)]"
+    },
+    {
+      "date": "[Month Year]",
+      "title": "[Event 4 title]",
+      "category": "Education",
+      "text": "[About 30 words. What happened and why it matters.]",
+      "image": "",
+      "imageCaption": "",
+      "source": "[Source name, linked like [1](#sources)]"
+    },
+    {
+      "date": "[Month Year]",
+      "title": "[Event 5 title]",
+      "category": "Society",
+      "text": "[About 30 words. What happened and why it matters.]",
+      "image": "",
+      "imageCaption": "",
+      "source": "[Source name, linked like [1](#sources)]"
+    },
+    {
+      "date": "[Month Year]",
+      "title": "[Event 6 title]",
+      "category": "Politics",
+      "text": "[About 30 words. What happened and why it matters.]",
+      "image": "",
+      "imageCaption": "",
+      "source": "[Source name, linked like [1](#sources)]"
+    },
+    {
+      "date": "[Month Year]",
+      "title": "[Event 7 title]",
+      "category": "Banking & Currency",
+      "text": "[About 30 words. What happened and why it matters.]",
+      "image": "",
+      "imageCaption": "",
+      "source": "[Source name, linked like [1](#sources)]"
+    },
+    {
+      "date": "[Month Year]",
+      "title": "[Event 8 title]",
+      "category": "Health",
+      "text": "[About 30 words. What happened and why it matters.]",
+      "image": "",
+      "imageCaption": "",
+      "source": "[Source name, linked like [1](#sources)]"
+    },
+    {
+      "date": "[Month Year]",
+      "title": "[Event 9 title]",
+      "category": "Education",
+      "text": "[About 30 words. What happened and why it matters.]",
+      "image": "",
+      "imageCaption": "",
+      "source": "[Source name, linked like [1](#sources)]"
+    },
+    {
+      "date": "[Month Year]",
+      "title": "[Event 10 title]",
+      "category": "Society",
+      "text": "[About 30 words. What happened and why it matters.]",
+      "image": "",
+      "imageCaption": "",
+      "source": "[Source name, linked like [1](#sources)]"
+    },
+    {
+      "date": "[Month Year]",
+      "title": "[Event 11 title]",
+      "category": "Politics",
+      "text": "[About 30 words. What happened and why it matters.]",
+      "image": "",
+      "imageCaption": "",
+      "source": "[Source name, linked like [1](#sources)]"
+    },
+    {
+      "date": "[Month Year]",
+      "title": "[Event 12 title]",
+      "category": "Banking & Currency",
+      "text": "[About 30 words. What happened and why it matters.]",
+      "image": "",
+      "imageCaption": "",
+      "source": "[Source name, linked like [1](#sources)]"
+    }
+  ]
+}

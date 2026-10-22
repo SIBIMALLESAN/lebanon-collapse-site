@@ -1,0 +1,54 @@
+{
+  "exchange-rate": {
+    "title": "[Chart title: e.g. Lebanese pound vs. US dollar over time]",
+    "type": "line",
+    "yLabel": "[Y-axis label]",
+    "labels": [],
+    "datasets": [
+      {
+        "label": "[Series name]",
+        "data": []
+      }
+    ],
+    "source": ""
+  },
+  "middle-class-chart": {
+    "title": "[Chart title]",
+    "type": "bar",
+    "yLabel": "[Y-axis label]",
+    "labels": [],
+    "datasets": [
+      {
+        "label": "[Series name]",
+        "data": []
+      }
+    ],
+    "source": ""
+  },
+  "healthcare-chart": {
+    "title": "[Chart title]",
+    "type": "bar",
+    "yLabel": "[Y-axis label]",
+    "labels": [],
+    "datasets": [
+      {
+        "label": "[Series name]",
+        "data": []
+      }
+    ],
+    "source": ""
+  },
+  "education-chart": {
+    "title": "[Chart title]",
+    "type": "bar",
+    "yLabel": "[Y-axis label]",
+    "labels": [],
+    "datasets": [
+      {
+        "label": "[Series name]",
+        "data": []
+      }
+    ],
+    "source": ""
+  }
+}

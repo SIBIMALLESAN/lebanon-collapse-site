@@ -1,0 +1,60 @@
+{
+  "title": "Voices",
+  "intro": "[One or two sentences on whose stories are shared here and why they matter.]",
+  "topics": [
+    "Middle Class",
+    "Healthcare",
+    "Education",
+    "Financial Crisis"
+  ],
+  "voices": [
+    {
+      "quote": "[A quote from a real person, taken from an interview, article or video. Keep it to one to three sentences.]",
+      "name": "[Name 1]",
+      "role": "[Role, e.g. teacher in Beirut]",
+      "topic": "Middle Class",
+      "image": "",
+      "source": "[Where the quote comes from, linked like [1](#sources)]"
+    },
+    {
+      "quote": "[A quote from a real person, taken from an interview, article or video. Keep it to one to three sentences.]",
+      "name": "[Name 2]",
+      "role": "[Role, e.g. teacher in Beirut]",
+      "topic": "Healthcare",
+      "image": "",
+      "source": "[Where the quote comes from, linked like [1](#sources)]"
+    },
+    {
+      "quote": "[A quote from a real person, taken from an interview, article or video. Keep it to one to three sentences.]",
+      "name": "[Name 3]",
+      "role": "[Role, e.g. teacher in Beirut]",
+      "topic": "Education",
+      "image": "",
+      "source": "[Where the quote comes from, linked like [1](#sources)]"
+    },
+    {
+      "quote": "[A quote from a real person, taken from an interview, article or video. Keep it to one to three sentences.]",
+      "name": "[Name 4]",
+      "role": "[Role, e.g. teacher in Beirut]",
+      "topic": "Financial Crisis",
+      "image": "",
+      "source": "[Where the quote comes from, linked like [1](#sources)]"
+    },
+    {
+      "quote": "[A quote from a real person, taken from an interview, article or video. Keep it to one to three sentences.]",
+      "name": "[Name 5]",
+      "role": "[Role, e.g. teacher in Beirut]",
+      "topic": "Middle Class",
+      "image": "",
+      "source": "[Where the quote comes from, linked like [1](#sources)]"
+    },
+    {
+      "quote": "[A quote from a real person, taken from an interview, article or video. Keep it to one to three sentences.]",
+      "name": "[Name 6]",
+      "role": "[Role, e.g. teacher in Beirut]",
+      "topic": "Healthcare",
+      "image": "",
+      "source": "[Where the quote comes from, linked like [1](#sources)]"
+    }
+  ]
+}
