@@ -1,121 +1,69 @@
 {
   "title": "Timeline",
-  "intro": "[One or two sentences introducing the timeline. Click any event to read more.]",
-  "categories": [
-    "Politics",
-    "Banking & Currency",
-    "Health",
-    "Education",
-    "Society"
-  ],
+  "intro": "A brief timeline of the events that have led to the Lebanese Financial crisis.",
   "events": [
     {
-      "date": "[Month Year]",
-      "title": "[Event 1 title]",
-      "category": "Politics",
-      "text": "[About 30 words. What happened and why it matters.]",
+      "date": "April 1975",
+      "title": "Devaluation of the Lebanese pound",
+      "text": "Following the Lebanese Civil War, the Lira was severly devalued which made it necessary for the currency to be pegged to the U.S dollar in order to maintain that value. The result of this was that post war Lebanon had an economy that relied on foreign currency to maintain the trade defecit and the growing public debt.",
       "image": "images/timeline/event-1.jpg",
-      "imageCaption": "Caption: describe the photo and credit the photographer",
-      "source": "[Source name, linked like [1](#sources)]"
+      "imageCaption": "Caption: Fedayeen from Fateh at a rally in Beirut, Lebanon"
     },
     {
-      "date": "[Month Year]",
-      "title": "[Event 2 title]",
-      "category": "Banking & Currency",
-      "text": "[About 30 words. What happened and why it matters.]",
+      "date": "June 2016",
+      "title": "The swap",
+      "text": "The central bank started exchanging public debt against Eurobonds, or labelled in foreign currency. As a result the Lebanese public was able to avoid a liquidity crisis of the time.",
       "image": "",
-      "imageCaption": "",
-      "source": "[Source name, linked like [1](#sources)]"
+      "imageCaption": ""
     },
     {
-      "date": "[Month Year]",
-      "title": "[Event 3 title]",
-      "category": "Health",
-      "text": "[About 30 words. What happened and why it matters.]",
+      "date": "August 2019",
+      "title": "Lebanon starts fails in attracting sufficient foreign inflows.",
+      "text": "By exchanging public debt for foreign currency, Lebanon was able to avoid the financial crisis but it also increased the public debt. As early as late 2018 commercial banks started to block access to withdrawals from depositers. This among many other reasons caused the black market exchange rate to diverge from the official exchange rate.",
       "image": "",
-      "imageCaption": "",
-      "source": "[Source name, linked like [1](#sources)]"
+      "imageCaption": ""
     },
     {
-      "date": "[Month Year]",
-      "title": "[Event 4 title]",
-      "category": "Education",
-      "text": "[About 30 words. What happened and why it matters.]",
-      "image": "",
-      "imageCaption": "",
-      "source": "[Source name, linked like [1](#sources)]"
+      "date": "October 2019",
+      "title": "October 17th revolution",
+      "text": "The october 17th revolution, also known as Hirak or Thawrah, were a series of protests in response to increased goverment taxation. The protests directly led to the resignation of Lebanon's prime minister, Saad Hariri.",
+      "image": "images/timeline/event-2.jpg",
+      "imageCaption": "Protestor carries a Lebanese flag amidst the protests against the falling value of the Lebanese pound."
     },
     {
-      "date": "[Month Year]",
-      "title": "[Event 5 title]",
-      "category": "Society",
-      "text": "[About 30 words. What happened and why it matters.]",
+      "date": "January 2020",
+      "title": "Lebanons debt peaks",
+      "text": "The head of bank research at Bank audi stated that Lebanese banks owned 12.7 billion of the countries outstanding 30 billion Eurobonds as of January 2020.",
       "image": "",
-      "imageCaption": "",
-      "source": "[Source name, linked like [1](#sources)]"
+      "imageCaption": ""
     },
     {
-      "date": "[Month Year]",
-      "title": "[Event 6 title]",
-      "category": "Politics",
-      "text": "[About 30 words. What happened and why it matters.]",
+      "date": "August 2020",
+      "title": "Covid-19",
+      "text": "Lebanon started to see an explosion in Covid-19 cases reporting almost 2000 new cases a day in some months. This caused more businesses to lay off their employees and shut their doors.",
       "image": "",
-      "imageCaption": "",
-      "source": "[Source name, linked like [1](#sources)]"
+      "imageCaption": ""
     },
     {
-      "date": "[Month Year]",
-      "title": "[Event 7 title]",
-      "category": "Banking & Currency",
-      "text": "[About 30 words. What happened and why it matters.]",
+      "date": "June 2021",
+      "title": "exchange rates worsen",
+      "text": "Even after the government shutdown, commercial banks restricted depositer access to their money which further increased the peoples distruct in the banks. The exchange rate also exponentially declined with 3,000 Lira per dollar in April 2020, 14,000 Lira per dollar in March 2021, and 15,200 Lira per dollar in June 2021.",
       "image": "",
-      "imageCaption": "",
-      "source": "[Source name, linked like [1](#sources)]"
+      "imageCaption": ""
     },
     {
-      "date": "[Month Year]",
-      "title": "[Event 8 title]",
-      "category": "Health",
-      "text": "[About 30 words. What happened and why it matters.]",
+      "date": "November 2024",
+      "title": "Regional conflicts",
+      "text": "Conflicts in the region caused an estimated loss of 14 billion ",
       "image": "",
-      "imageCaption": "",
-      "source": "[Source name, linked like [1](#sources)]"
+      "imageCaption": ""
     },
     {
-      "date": "[Month Year]",
-      "title": "[Event 9 title]",
-      "category": "Education",
-      "text": "[About 30 words. What happened and why it matters.]",
-      "image": "",
-      "imageCaption": "",
-      "source": "[Source name, linked like [1](#sources)]"
-    },
-    {
-      "date": "[Month Year]",
-      "title": "[Event 10 title]",
-      "category": "Society",
-      "text": "[About 30 words. What happened and why it matters.]",
-      "image": "",
-      "imageCaption": "",
-      "source": "[Source name, linked like [1](#sources)]"
-    },
-    {
-      "date": "[Month Year]",
-      "title": "[Event 11 title]",
-      "category": "Politics",
-      "text": "[About 30 words. What happened and why it matters.]",
-      "image": "",
-      "imageCaption": "",
-      "source": "[Source name, linked like [1](#sources)]"
-    },
-    {
-      "date": "[Month Year]",
-      "title": "[Event 12 title]",
-      "category": "Banking & Currency",
-      "text": "[About 30 words. What happened and why it matters.]",
-      "image": "",
-      "imageCaption": "",
-      "source": "[Source name, linked like [1](#sources)]"
+      "date": "January 2025",
+      "title": "New president elected",
+      "text": "Lebanon's new president Joseph Aoun was elected and reformed the government to better address the current financial issues.",
+      "image": "images/timeline/event-3.jpg",
+      "imageCaption": "Lebanons new president, Joseph Aoun."
     }
   ]
 }
