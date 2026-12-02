@@ -9,52 +9,46 @@
   ],
   "voices": [
     {
-      "quote": "[A quote from a real person, taken from an interview, article or video. Keep it to one to three sentences.]",
-      "name": "[Name 1]",
-      "role": "[Role, e.g. teacher in Beirut]",
-      "topic": "Middle Class",
-      "image": "",
-      "source": "[Where the quote comes from, linked like [1](#sources)]"
-    },
-    {
-      "quote": "[A quote from a real person, taken from an interview, article or video. Keep it to one to three sentences.]",
-      "name": "[Name 2]",
-      "role": "[Role, e.g. teacher in Beirut]",
+      "quote": "I wanted them to cry to make sure they were alive.",
+      "name": "Pamela Zeinoun",
+      "role": "27-year-old paediatric nurse at Saint George Hospital",
       "topic": "Healthcare",
-      "image": "",
-      "source": "[Where the quote comes from, linked like [1](#sources)]"
+      "image": ""
     },
     {
-      "quote": "[A quote from a real person, taken from an interview, article or video. Keep it to one to three sentences.]",
-      "name": "[Name 3]",
-      "role": "[Role, e.g. teacher in Beirut]",
+      "quote": "“this salary won’t be enough to just drive to and back from school.",
+      "name": "Walid Nasser",
+      "role": "public-school PE teacher",
       "topic": "Education",
-      "image": "",
-      "source": "[Where the quote comes from, linked like [1](#sources)]"
+      "image": ""
     },
     {
-      "quote": "[A quote from a real person, taken from an interview, article or video. Keep it to one to three sentences.]",
-      "name": "[Name 4]",
-      "role": "[Role, e.g. teacher in Beirut]",
+      "quote": "My mothers teacher pension fell from $2,000 to about $100–200 a month.",
+      "name": "Mohammad Najem",
+      "role": "runs a digital rights group in Beirut",
+      "topic": "Education",
+      "image": ""
+    },
+    {
+      "quote": "the top 1%, own more than 70% of the national income",
+      "name": "Hussein Cheaito",
+      "role": "development economist and researcher",
       "topic": "Financial Crisis",
-      "image": "",
-      "source": "[Where the quote comes from, linked like [1](#sources)]"
+      "image": ""
     },
     {
-      "quote": "[A quote from a real person, taken from an interview, article or video. Keep it to one to three sentences.]",
-      "name": "[Name 5]",
-      "role": "[Role, e.g. teacher in Beirut]",
+      "quote": "Also, more and more people are begging in the streets, mainly children but also elderly people,",
+      "name": "Anna Fleischer",
+      "role": "Heinrich Böll Foundation in Beirut",
       "topic": "Middle Class",
-      "image": "",
-      "source": "[Where the quote comes from, linked like [1](#sources)]"
+      "image": ""
     },
     {
-      "quote": "[A quote from a real person, taken from an interview, article or video. Keep it to one to three sentences.]",
-      "name": "[Name 6]",
-      "role": "[Role, e.g. teacher in Beirut]",
+      "quote": "Lebanon was once the medical capital of the Middle East, and its health system has now been stripped to the bones.",
+      "name": "Nancy Northup",
+      "role": "opinion writer",
       "topic": "Healthcare",
-      "image": "",
-      "source": "[Where the quote comes from, linked like [1](#sources)]"
+      "image": ""
     }
   ]
 }

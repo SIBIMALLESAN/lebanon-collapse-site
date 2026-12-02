@@ -1,7 +1,5 @@
 # Sources
 
-[One sentence about how the sources were chosen.] Citations follow MLA 9th edition and are listed alphabetically.
-
 ## Works Cited
 
 1. Access Center for Human Rights. "Position Paper: The Absence of Educational Oversight and Its Impact on the Quality of Education in Afternoon Shift Schools for Syrian Refugee Children in Lebanon." *Access Center for Human Rights*, 2 Mar. 2026, [achrights.org/en/2026/03/02/16286/](https://achrights.org/en/2026/03/02/16286/). Accessed 2 Dec. 2026.
@@ -21,23 +19,3 @@
 15. [Reporter's name]. "[Exact headline]." *Reuters*, 8 July 2021, [reuters.com/world/middle-east/schools-out-good-lebanese-teachers-flee-financial-crisis-builds-2021-07-08/](https://www.reuters.com/world/middle-east/schools-out-good-lebanese-teachers-flee-financial-crisis-builds-2021-07-08/). Accessed 2 Dec. 2026.
 16. [Author names]. "[Exact title]." *Eastern Mediterranean Health Journal*, vol. 29, no. 3, 2023, [emro.who.int/emhj-volume-29-2023/volume-29-issue-3/weakening-of-the-lebanese-health-sector.html](https://www.emro.who.int/emhj-volume-29-2023/volume-29-issue-3/weakening-of-the-lebanese-health-sector.html). Accessed 2 Dec. 2026.
 17. Youssef, Tala. "Lebanon's Failure in Education." *Outlook*, American University of Beirut, 28 Apr. 2023, [sites.aub.edu.lb/outlook/2023/04/28/lebanons-failure-in-education/](https://sites.aub.edu.lb/outlook/2023/04/28/lebanons-failure-in-education/). Accessed 2 Dec. 2026.
-
-<!-- Number sources to match the [1](#sources) style links in the other tabs. -->
-
-## Image Credits
-
-| Image | Tab | Creator / source |
-|---|---|---|
-| Protesters at the Central Bank | Overview | Hassan Amar |
-| Man leaving a bakery with bread | Middle Class | Joseph Eid / AFP |
-| Fuel prices | Middle Class | Mohamed Azakir / Reuters |
-| Family outside a hospital room | Healthcare | [Photographer, source] |
-| Students sitting an exam | Education | [Photographer, source] |
-| Beirut port after the explosion | Other Factors | Hussein Malla / AP |
-| Rally in Beirut | Timeline | [Photographer, source] |
-| Protester with a Lebanese flag | Timeline | [Photographer, source] |
-| President Joseph Aoun | Timeline | [Photographer, source] |
-
-## About This Project
-
-[Your name, class, teacher, date. One or two sentences about the project.]
