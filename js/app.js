@@ -8,15 +8,13 @@ const TABS = [
   { id: 'middle-class',     title: 'Middle Class',     type: 'markdown', file: 'content/middle-class.md',     target: 500 },
   { id: 'healthcare',       title: 'Healthcare',       type: 'markdown', file: 'content/healthcare.md',       target: 500 },
   { id: 'education',        title: 'Education',        type: 'markdown', file: 'content/education.md',        target: 500 },
-  { id: 'financial-crisis', title: 'Financial Crisis', type: 'markdown', file: 'content/financial-crisis.md', target: 500 },
+  { id: 'financial-crisis', title: 'Other Factors',    type: 'markdown', file: 'content/financial-crisis.md', target: 500 },
   { id: 'voices',           title: 'Voices',           type: 'voices',   file: 'data/voices.json',            target: 250 },
   { id: 'sources',          title: 'Sources',          type: 'markdown', file: 'content/sources.md',          target: 0 },
 ];
-const SITE_TARGET = 3000; // ~10 double-spaced pages
 
 const view = document.getElementById('view');
 const nav = document.getElementById('tabs');
-const progress = document.getElementById('progress');
 let activeCharts = [];
 let chartData = null;
 
@@ -246,31 +244,6 @@ function voicesWords(data) {
   return countWords([data.intro, ...data.voices.flatMap(v => [v.quote, v.role])].join(' '));
 }
 
-// ---------- word-count progress ----------
-
-// Counts every tab without rendering it, for the whole-site total.
-async function tabWords(tab) {
-  if (tab.type === 'markdown') {
-    const div = document.createElement('div');
-    div.innerHTML = marked.parse(await load(tab.file));
-    return markdownWords(div);
-  }
-  const data = await load(tab.file, true);
-  return tab.type === 'timeline' ? timelineWords(data) : voicesWords(data);
-}
-
-async function showProgress(tab, words) {
-  const counts = await Promise.all(TABS.map(t => tabWords(t).catch(() => 0)));
-  const total = counts.reduce((a, b) => a + b, 0);
-  const bar = (label, n, goal) => {
-    const pct = Math.min(100, Math.round((n / goal) * 100));
-    return `<div class="meter"><span class="meter-label">${label}</span>
-      <span class="meter-track" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></span>
-      <span class="meter-num">${n.toLocaleString()} / ${goal.toLocaleString()} words</span></div>`;
-  };
-  progress.innerHTML = (tab.target ? bar(`This tab`, words, tab.target) : '') + bar('Whole site', total, SITE_TARGET);
-}
-
 // ---------- routing ----------
 
 const renderers = { markdown: renderMarkdown, timeline: renderTimeline, voices: renderVoices };
@@ -304,7 +277,6 @@ async function route() {
   </nav>`);
 
   document.title = `${tab.title} · Lebanon in Collapse`;
-  showProgress(tab, words);
 }
 
 window.addEventListener('hashchange', () => { route().then(() => window.scrollTo(0, 0)); });

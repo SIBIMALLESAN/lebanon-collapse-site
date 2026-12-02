@@ -229,12 +229,6 @@ code { font-size: .88em; background: var(--surface-2); padding: .1em .35em; bord
 .pager-next { text-align: right; margin-left: auto; }
 
 .site-footer { border-top: 1px solid var(--border); padding: 20px 16px 32px; }
-.progress { max-width: var(--measure); margin: 0 auto; display: grid; gap: 8px; }
-.meter { display: grid; grid-template-columns: 6.5em 1fr auto; align-items: center; gap: 12px; font-size: .82rem; }
-.meter-label { color: var(--muted); }
-.meter-track { height: 6px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
-.meter-track i { display: block; height: 100%; background: var(--accent); border-radius: inherit; transition: width .3s; }
-.meter-num { color: var(--muted); font-variant-numeric: tabular-nums; }
 .footer-note { max-width: var(--measure); margin: 16px auto 0; font-size: .82rem; color: var(--muted); }
 
 .error {
@@ -252,6 +246,4 @@ code { font-size: .88em; background: var(--surface-2); padding: .1em .35em; bord
   .tl-title { grid-column: 1 / -1; }
   .tl-date { grid-row: 1; }
   .voices { grid-template-columns: 1fr; }
-  .meter { grid-template-columns: 1fr auto; }
-  .meter-track { grid-column: 1 / -1; grid-row: 2; }
 }
